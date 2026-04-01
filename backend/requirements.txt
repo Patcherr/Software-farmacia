@@ -1,0 +1,27 @@
+# Django Core
+Django>=5.0,<6.0
+djangorestframework>=3.14,<4.0
+
+# Multi-tenant
+django-tenants>=3.5,<4.0
+
+# Autenticación JWT
+djangorestframework-simplejwt>=5.3,<6.0
+
+# Filtros API
+django-filter>=23.0,<24.0
+
+# CORS
+django-cors-headers>=4.3,<5.0
+
+# PostgreSQL
+psycopg2-binary>=2.9,<3.0
+
+# Configuración
+python-dotenv>=1.0,<2.0
+
+# Utils
+Pillow>=10.0,<11.0
+
+# Development
+django-extensions>=3.2,<4.0
